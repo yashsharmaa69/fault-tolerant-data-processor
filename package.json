@@ -1,0 +1,16 @@
+{
+  "name": "fault-tolerant-data-processor",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --workspace backend run dev",
+    "client": "npm --workspace frontend run dev",
+    "test": "npm --workspace backend test",
+    "build": "npm --workspace frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
